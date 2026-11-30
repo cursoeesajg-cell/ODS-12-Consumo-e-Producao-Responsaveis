@@ -585,9 +585,9 @@ input:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
 
-    html {
+    /* html {
         scroll-behavior: auto;
-    }
+    } */
 
     *,
     *::before,
