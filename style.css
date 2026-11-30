@@ -1,8 +1,3 @@
-
-/* ========================================
-   CONFIGURAÇÃO GERAL
-======================================== */
-
 * {
     box-sizing: border-box;
 }
@@ -22,10 +17,6 @@ body {
     min-width: 320px;
     overflow-x: clip;
 }
-
-/* ========================================
-   CABEÇALHO
-======================================== */
 
 header {
     background-color: #16834a;
@@ -54,15 +45,12 @@ header p {
     border-radius: 15px;
 }
 
-
-
 main {
     width: 85%;
     max-width: 1000px;
     margin: 30px auto;
 }
- 
-                                                                                                     
+
 section {
     background: white;
     padding: 25px;
@@ -72,7 +60,7 @@ section {
     box-shadow: 0 4px 12px rgba(22, 131, 74, 0.08);
     min-width: 0;
 }
-   
+
 h2 {
     color: white;
     background: #16834a;
@@ -94,8 +82,6 @@ h3 {
     overflow-wrap: break-word;
 }
 
-
-
 p {
     font-size: 16px;
     line-height: 1.7;
@@ -106,7 +92,6 @@ p {
     margin-bottom: 15px;
     overflow-wrap: break-word;
 }
-
 
 img {
     display: block;
@@ -127,8 +112,6 @@ img {
 .imagem-metas {
     width: 650px;
 }
-
-
 
 .container-rs {
     display: grid;
@@ -160,7 +143,6 @@ img {
     margin-top: 5px;
 }
 
-
 ul {
     padding: 20px 35px;
     background: #f5faf6;
@@ -173,7 +155,6 @@ li {
     overflow-wrap: break-word;
 }
 
-
 .conclusao p {
     margin-bottom: 25px;
     padding: 20px;
@@ -185,7 +166,6 @@ li {
     margin-top: 30px;
     margin-bottom: 20px;
 }
-
 
 .botao {
     display: inline-block;
@@ -239,8 +219,6 @@ footer p {
     font-size: 13px;
 }
 
-
-
 .quiz {
     background-color: #f0f8f0;
     padding: 35px;
@@ -288,8 +266,6 @@ footer p {
     accent-color: #328b43;
 }
 
-
-
 .resultado {
     text-align: center;
     margin-top: 25px;
@@ -302,8 +278,6 @@ footer p {
 .resultado h3 {
     margin-bottom: 10px;
 }
-
-/* BOTÃO DO QUIZ */
 
 .quiz button {
     display: block;
@@ -331,20 +305,19 @@ footer p {
     transform: scale(0.97);
 }
 
-
-
 #botaovideo {
     display: block;
+    width: fit-content;
     margin: 25px auto;
     padding: 14px 30px;
     background-color: #16834a;
     color: white;
-    border: none;
+    text-decoration: none;
     border-radius: 10px;
     font-size: 16px;
     font-weight: bold;
+    text-align: center;
     cursor: pointer;
-
     transition: background-color 0.3s ease,
                 transform 0.3s ease,
                 box-shadow 0.3s ease;
@@ -360,8 +333,6 @@ footer p {
     transform: scale(0.95);
 }
 
-
-
 button:focus-visible,
 a:focus-visible,
 input:focus-visible {
@@ -369,8 +340,19 @@ input:focus-visible {
     outline-offset: 3px;
 }
 
-
 @media (max-width: 900px) {
+
+    body {
+        margin: 0;
+    }
+
+    .curiosidades {
+        padding: 0 15px;
+    }
+
+    .conclusao {
+        margin: 0 15px 25px;
+    }
 
     main {
         width: 90%;
@@ -394,15 +376,11 @@ input:focus-visible {
 
 }
 
-
-
 @media (max-width: 600px) {
 
     body {
         width: 100%;
     }
-
-   
 
     header {
         padding: 25px 15px;
@@ -421,8 +399,6 @@ input:focus-visible {
         line-height: 1.5;
     }
 
-    /* CONTEÚDO */
-
     main {
         width: 94%;
         margin: 20px auto;
@@ -434,8 +410,6 @@ input:focus-visible {
         border-radius: 15px;
     }
 
-    /* TÍTULOS */
-
     h2 {
         font-size: 19px;
         padding: 13px;
@@ -446,8 +420,6 @@ input:focus-visible {
         font-size: 17px;
         padding: 10px;
     }
-
-    
 
     p {
         font-size: 15px;
@@ -461,8 +433,6 @@ input:focus-visible {
         padding: 13px;
         text-align: left;
     }
-
-    /* IMAGENS */
 
     img {
         max-width: 100%;
@@ -479,8 +449,6 @@ input:focus-visible {
         width: 100%;
     }
 
-    /* OS 5 RS */
-
     .container-rs {
         grid-template-columns: 1fr;
         gap: 12px;
@@ -490,8 +458,6 @@ input:focus-visible {
         padding: 15px;
     }
 
-    /* LISTAS */
-
     ul {
         padding: 15px 25px;
     }
@@ -500,8 +466,6 @@ input:focus-visible {
         font-size: 14px;
         line-height: 1.6;
     }
-
-    /* BOTÕES */
 
     #botao {
         display: block;
@@ -518,8 +482,6 @@ input:focus-visible {
         padding: 14px 20px;
     }
 
-    
-
     .quiz {
         padding: 20px;
         margin: 20px auto;
@@ -533,8 +495,6 @@ input:focus-visible {
     .quiz button {
         max-width: 100%;
     }
-
-    /* RODAPÉ */
 
     footer {
         padding: 20px 15px;
@@ -555,7 +515,6 @@ input:focus-visible {
     }
 
 }
-
 
 @media (max-width: 360px) {
 
@@ -581,13 +540,7 @@ input:focus-visible {
 
 }
 
-
-
 @media (prefers-reduced-motion: reduce) {
-
-    /* html {
-        scroll-behavior: auto;
-    } */
 
     *,
     *::before,
@@ -597,35 +550,4 @@ input:focus-visible {
         transition-duration: 0.01ms !important;
     }
 
-}
-
-
-
-#botaovideo {
-    display: block;
-    width: fit-content;
-    margin: 25px auto;
-    padding: 14px 30px;
-    background-color: #16834a;
-    color: white;
-    text-decoration: none;
-    border-radius: 10px;
-    font-size: 16px;
-    font-weight: bold;
-    text-align: center;
-    cursor: pointer;
-
-    transition: background-color 0.3s ease,
-                transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
-
-#botaovideo:hover {
-    background-color: #116b3c;
-    transform: scale(1.05);
-    box-shadow: 0 0 15px rgba(22, 131, 74, 0.5);
-}
-
-#botaovideo:active {
-    transform: scale(0.95);
 }
